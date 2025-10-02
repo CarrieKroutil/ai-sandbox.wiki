@@ -13,6 +13,19 @@ List of books to help with getting started:
 - [Software Testing with Generative AI by Mark Winteringham](https://www.manning.com/books/software-testing-with-generative-ai)
     - Code: https://github.com/mwinteringham/ai-assisted-testing
 
+# Videos
+
+- YouTube Channel: [Computerphile](https://www.youtube.com/@Computerphile) - E.g. [AI Language Models & Transformers](https://www.youtube.com/watch?v=rURRYI66E54)
+- YouTube Channel: [ManifoldAILearning](https://www.youtube.com/@ManifoldAILearning)
+- YouTube Channel: [kuljotbakshi967](https://www.youtube.com/@kuljotbakshi967)
+- [Azure AI Foundry Guide: OpenAI Setup + API Call Tutorial](https://www.youtube.com/watch?v=UB3q4OY3pPM)
+
+# Courses
+
+- Udemy: [Productionize Azure AI Foundry Agents with API Management](https://www.udemy.com/course/productionize-azure-ai-foundry-agents-with-api-management)
+- Udemy: [Azure AI Agents with Azure Kubernetes Service (AKS)](https://www.udemy.com/course/azure-ai-agents-with-azure-kubernetes-service-aks)
+
+
 # Code Setup
 
 - IDE—Visual Studio Code (or similar)
