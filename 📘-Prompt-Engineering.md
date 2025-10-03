@@ -30,6 +30,10 @@ Here’s a carefully designed prompt:
 
 ---
 
+To see a bunch more examples, check out https://github.com/f/awesome-chatgpt-prompts
+
+---
+
 ## 💡 Pro Tips for Great Prompt Engineering
 
 | **Tip** | **Why It Matters** |
