@@ -24,6 +24,8 @@ List of books to help with getting started:
 
 - Udemy: [Productionize Azure AI Foundry Agents with API Management](https://www.udemy.com/course/productionize-azure-ai-foundry-agents-with-api-management)
 - Udemy: [Azure AI Agents with Azure Kubernetes Service (AKS)](https://www.udemy.com/course/azure-ai-agents-with-azure-kubernetes-service-aks)
+- Udemy: [LangChain- Develop AI Agents with LangChain & LangGraph](https://www.udemy.com/course/langchain)
+- Udemy: [Generative AI 2025 Executive Briefing: LLMs for Leaders](https://www.udemy.com/course/executive-briefing-generative-ai-and-large-language-models-llm)
 
 
 # Code Setup
